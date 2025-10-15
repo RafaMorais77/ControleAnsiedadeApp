@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "101997487481",
+    "project_id": "controleansiedadeapp",
+    "storage_bucket": "controleansiedadeapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:101997487481:android:8d3421344e585a63373ba8",
+        "android_client_info": {
+          "package_name": "com.rdm.controleansiedadeapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "101997487481-orldk6jdg27f0qqgc5nu717rf931u675.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.rdm.controleansiedadeapp",
+            "certificate_hash": "e931d024b6f70cb0c5c4185c123f56032fd3badd"
+          }
+        },
+        {
+          "client_id": "101997487481-7tqmeeu6t0rqijaeod3lfuln99fom6f6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBz2x7yDdbi8Np7PAKXZmLzr_QiTnAuAaE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "101997487481-7tqmeeu6t0rqijaeod3lfuln99fom6f6.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
